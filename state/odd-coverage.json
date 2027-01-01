@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "declaration_version": "1.1.2",
-  "generated": "2026-12-31T21:56:16.729Z",
+  "generated": "2027-01-01T02:50:38.917Z",
   "target_total": 500,
   "cells": [
     {
@@ -165,11 +165,11 @@
       "fixture_ids": [],
       "target": 41,
       "have_full_package": 0,
-      "have_total": 0,
-      "label": "MISSING",
-      "priority": 3,
+      "have_total": 1,
+      "label": "UNDER-COVERED",
+      "priority": 2.9268,
       "uncovered_reasons": [
-        "need 41 more packages (0/41)",
+        "need 40 more packages (1/41)",
         "no full-package yet"
       ]
     },
@@ -314,11 +314,11 @@
       "fixture_ids": [],
       "target": 40,
       "have_full_package": 0,
-      "have_total": 0,
-      "label": "MISSING",
-      "priority": 3,
+      "have_total": 1,
+      "label": "UNDER-COVERED",
+      "priority": 2.925,
       "uncovered_reasons": [
-        "need 40 more packages (0/40)",
+        "need 39 more packages (1/40)",
         "no full-package yet"
       ]
     }
@@ -327,14 +327,14 @@
     "usa:DETAILED_DESIGN",
     "uae:FEASIBILITY_CONCEPT",
     "uae:PRELIMINARY_DESIGN",
-    "uae:DETAILED_DESIGN+PRELIMINARY_DESIGN",
     "uae:DETAILED_DESIGN",
     "canada:DETAILED_DESIGN",
     "canada:PRELIMINARY_DESIGN",
     "international:DETAILED_DESIGN",
     "uk:DETAILED_DESIGN",
-    "usa:FEASIBILITY_CONCEPT",
+    "uae:DETAILED_DESIGN+PRELIMINARY_DESIGN",
     "international:FEASIBILITY_CONCEPT",
+    "usa:FEASIBILITY_CONCEPT",
     "uk:PRELIMINARY_DESIGN",
     "usa:PRELIMINARY_DESIGN",
     "international:PRELIMINARY_DESIGN",
